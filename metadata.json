@@ -1,0 +1,5 @@
+{
+  "name": "JS Array Playground",
+  "description": "A React-focused JavaScript playground featuring 20 advanced challenges on Immutability, Arrow Functions, Spread Syntax, Map/Filter/Reduce, and State Normalization.",
+  "requestFramePermissions": []
+}
